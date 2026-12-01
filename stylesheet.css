@@ -1,0 +1,83 @@
+/* Basis */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #222;
+  background: #f5f7fb;
+}
+
+/* Layout */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+/* Header + Nav */
+header {
+  background: #1e1f29;            /* donker paars/zwartig */
+  color: #fff;
+  padding: 20px 16px;
+}
+header h1 {
+  margin: 0 0 8px;
+  font-size: 1.8rem;
+}
+nav a {
+  color: #ffd34d;                  /* accent */
+  text-decoration: none;
+  margin-right: 12px;
+  padding: 4px 6px;
+  border-radius: 4px;
+}
+nav a:hover,
+nav a:focus {
+  background: rgba(255, 211, 77, 0.15);
+  outline: none;
+}
+
+/* Sections */
+section {
+  background: #ffffff;
+  margin: 16px 0;
+  padding: 16px;
+  border: 1px solid #e6e8ef;
+  border-radius: 8px;
+}
+section h2 {
+  margin-top: 0;
+  font-size: 1.4rem;
+}
+
+/* Lijsten */
+ul {
+  padding-left: 18px;
+}
+li { margin: 6px 0; }
+
+/* Artikels (nieuws) */
+article {
+  border-left: 4px solid #5a6cff;  /* subtiele kleuraccent */
+  padding: 10px 12px;
+  margin: 12px 0;
+  background: #f7f8ff;
+  border-radius: 6px;
+}
+article h3 {
+  margin: 0 0 6px;
+  font-size: 1.1rem;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  color: #666;
+  padding: 24px 16px;
+}
+
+/* Kleine responsive touch */
+@media (min-width: 700px) {
+  nav a { margin-right: 16px; }
+  section { padding: 20px; }
